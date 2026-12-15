@@ -59,6 +59,13 @@ title: Tienda de componentes electrónicos
   >
   </div>
 
+  <div class="quote-cart">
+  <span>Mi solicitud de cotización</span>
+  <span class="cart-counter">
+    <span id="cart-count">0</span> productos
+  </span>
+</div>
+
   <div class="filter-buttons" aria-label="Filtrar productos">
   <button class="filter-button active" data-filter="all" type="button">Todos</button>
   <button class="filter-button" data-filter="desarrollo" type="button">Desarrollo</button>
