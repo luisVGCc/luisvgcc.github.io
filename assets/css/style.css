@@ -512,4 +512,35 @@ section {
   border-color: #38bdf8;
   box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
 }
+
+/* Indicador de solicitud de cotización */
+.quote-cart {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  background: #151b24;
+  border: 1px solid #303744;
+  border-radius: 12px;
+  color: #e2e8f0;
+}
+
+.cart-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#cart-count {
+  font-weight: 800;
+}
  
