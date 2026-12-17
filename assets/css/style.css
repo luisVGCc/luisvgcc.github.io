@@ -54,10 +54,24 @@ html {
 }
 
 body {
-  background: var(--background);
+  background:
+    radial-gradient(
+      ellipse at 12% 8%,
+      rgba(34, 211, 238, 0.09),
+      transparent 32%
+    ),
+    radial-gradient(
+      ellipse at 88% 35%,
+      rgba(139, 92, 246, 0.08),
+      transparent 35%
+    ),
+    var(--background);
+
+  background-attachment: fixed;
   color: var(--text);
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 a {
@@ -70,11 +84,21 @@ a {
 .site-header {
   min-height: 75px;
   padding: 0 8%;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
   border-bottom: 1px solid var(--border);
-  background: rgba(8, 13, 24, 0.96);
+  background: rgba(5, 8, 22, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
 }
 
 .logo {
@@ -93,13 +117,15 @@ a {
 }
 
 .site-header nav a {
+  position: relative;
   color: var(--muted);
   font-size: 14px;
-  transition: color 0.2s;
+  transition: color var(--transition-fast);
 }
 
 .site-header nav a:hover {
   color: var(--accent);
+  text-shadow: 0 0 14px rgba(34, 211, 238, 0.4);
 }
 
 /* GENERAL */
