@@ -80,10 +80,12 @@ title: Tienda de componentes electrónicos
   <div class="product-grid">
 
     <article class="product-card" data-category="desarrollo">
-      <div class="product-visual visual-blue">
-        <span class="product-icon">⌘</span>
-        <span class="product-category">DESARROLLO</span>
-      </div>
+      <<div class="product-visual">
+  <img src="{{ '/assets/images/products/esp32-devkit.webp' | relative_url }}"
+       alt="Placa de desarrollo ESP32 DevKit"
+       loading="lazy">
+  <span class="product-category">IOT</span>
+</div>
 
       <div class="product-info">
         <span class="product-code">MOD-001</span>
@@ -159,12 +161,12 @@ title: Tienda de componentes electrónicos
       </div>
 
       <div class="product-info">
-        <span class="product-code">SEN-002</span>
-        <h3>Sensor de temperatura LM35</h3>
-        <p>
-          Sensor analógico para medición de temperatura
-          en proyectos electrónicos.
-        </p>
+       <div class="product-visual">
+  <img src="{{ '/assets/images/products/hc-sr04.webp' | relative_url }}"
+       alt="Sensor ultrasónico HC-SR04"
+       loading="lazy">
+  <span class="product-category">SENSORES</span>
+</div>
 
         <div class="product-footer">
           <strong>Consultar precio</strong>
@@ -201,12 +203,12 @@ title: Tienda de componentes electrónicos
       </div>
 
       <div class="product-info">
-        <span class="product-code">DIS-001</span>
-        <h3>Pantalla LCD 16×2</h3>
-        <p>
-          Pantalla alfanumérica para mostrar información
-          en proyectos y sistemas de control.
-        </p>
+      <div class="product-visual">
+  <img src="{{ '/assets/images/products/lcd-16x2.webp' | relative_url }}"
+       alt="Pantalla LCD alfanumérica 16 por 2"
+       loading="lazy">
+  <span class="product-category">VISUALIZACIÓN</span>
+</div>
 
         <div class="product-footer">
           <strong>Consultar precio</strong>
